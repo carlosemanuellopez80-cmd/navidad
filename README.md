@@ -1,4 +1,4 @@
-# Feliz Navidad - MOAUTO
+# Feliz Navidad - 
 
 Pagina navidena interactiva con arbol 3D, luces, regalos, nieve y musica generada con Web Audio.
 
