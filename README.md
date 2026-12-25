@@ -1,6 +1,6 @@
-# Feliz Navidad - MOAUTO
+# Feliz Cumpleanos Chaparra
 
-Pagina navidena interactiva con arbol 3D, luces, regalos, nieve y musica generada con Web Audio.
+Pagina de cumpleaños interactiva con rosas, luces brillantes, fondo princesa y Las Mañanitas generadas con Web Audio.
 
 ## Ver localmente
 
